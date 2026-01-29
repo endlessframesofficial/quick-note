@@ -1,0 +1,11 @@
+Release 1.0.2
+Welcome to Quick Note - the fastest way to capture your ideas.
+
+Features in this version:
+• 📝 Create rich notes and checklists instantly.
+• 🎨 Beautiful Masonry Grid layout for easy viewing.
+• 🌙 Full Dark Mode support.
+• 📌 Pin important notes to the top.
+• 🔍 Search your notes and tasks instantly.
+• 🔒 100% Offline & Private - your data stays on your device.
+• 🚀 Performance improvements.

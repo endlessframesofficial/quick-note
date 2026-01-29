@@ -1,0 +1,44 @@
+Short Description (Max 80 chars):
+--------------------------------
+Quick Note: The fastest way to capture ideas and to-do lists. Offline & Secure.
+
+Full Description:
+--------------------------------
+Capture your thoughts, ideas, and to-do lists instantly with Quick Note – the beautifully designed, offline-first simple note-taking app.
+
+Whether you're writing a quick memo, creating a shopping list, or storing important information, Quick Note offers a seamless and distraction-free experience.
+
+✨ Key Features:
+
+📝 Smart Note Taking
+- Create unlimited notes instantly.
+- Support for rich text titles and content.
+- Automatic "Last Updated" sorting keeps your recent work on top.
+
+✅ Powerful Checklists
+- Create to-do lists, shopping lists, and task lists.
+- Check off items as you go.
+- Smart sorting moves completed items to the bottom.
+
+🎨 Beautiful & Modern Design
+- Stunning Masonry Grid layout (Pinterest-style) for a visual overview.
+- Premium UI with "Royal Blue" branding and glassmorphism elements.
+- Smooth animations and transitions.
+- Toggle between Grid and List views.
+
+🌙 Light & Dark Mode
+- Fully supported Dark Mode for comfortable night-time writing.
+- Toggle themes instantly with a single tap.
+
+📌 Pin Important Notes
+- Keep your most important tasks or ideas at the top of your list with the Pin feature.
+
+🔒 Privacy First & 100% Offline
+- No internet required.
+- No login or sign-up needed.
+- All your data is stored locally on your device. Your notes are yours alone.
+
+🔍 Fast Search
+- Find any note or checklist item instantly with the powerful search bar.
+
+Download Quick Note today and experience the fastest, cleanest way to stay organized!

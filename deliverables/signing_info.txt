@@ -1,0 +1,10 @@
+KEYSTORE CREDENTIALS
+--------------------
+File: android/upload-keystore.jks (or android/app/upload-keystore.jks)
+Keystore Password: password
+Key Alias: upload
+Key Password: password
+
+IMPORTANT:
+Keep the .jks file safe! You need it to update your app on the Play Store. 
+If you lose it, you cannot upload new versions.
